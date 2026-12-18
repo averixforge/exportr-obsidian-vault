@@ -1,0 +1,15 @@
+/* Clean, calm styling for Exportr Obsidian callouts ([!question], [!abstract], [!note]-) */
+.callout[data-callout="question"] {
+  --callout-color: 79, 70, 229;
+  border-radius: 10px;
+}
+
+.callout[data-callout="abstract"] {
+  --callout-color: 15, 118, 110;
+  border-radius: 10px;
+}
+
+.callout[data-callout="note"] {
+  --callout-color: 100, 116, 139;
+  border-radius: 10px;
+}
